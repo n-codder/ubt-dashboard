@@ -24,7 +24,7 @@
     {
       "id": 16943194,
       "competition_key": "aba_league",
-      "start_utc": "2026-12-20T17:00:00+00:00",
+      "start_utc": "2026-12-20T16:00:00+00:00",
       "home": "KK Zadar",
       "away": "U-Banca Transilvania Cluj-Napoca"
     },
@@ -50,10 +50,10 @@
       "away": "Fraport Skyliners Frankfurt"
     },
     {
-      "id": 16943218,
+      "id": 17682111,
       "competition_key": "aba_league",
-      "start_utc": "2027-01-04T17:00:00+00:00",
-      "home": "BC Dubai",
+      "start_utc": "2027-01-03T11:00:00+00:00",
+      "home": "KK Mega Basket",
       "away": "U-Banca Transilvania Cluj-Napoca"
     },
     {
@@ -103,6 +103,13 @@
       "competition_key": "aba_league",
       "start_utc": "2027-01-28T17:00:00+00:00",
       "home": "Perspektiva Ilirija",
+      "away": "U-Banca Transilvania Cluj-Napoca"
+    },
+    {
+      "id": 16943218,
+      "competition_key": "aba_league",
+      "start_utc": "2027-02-05T17:00:00+00:00",
+      "home": "BC Dubai",
       "away": "U-Banca Transilvania Cluj-Napoca"
     }
   ]
