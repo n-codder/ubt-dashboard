@@ -339,12 +339,12 @@ ABA League,aba_league,2026,16943165,10,2026-12-06,KK Bosna,L,UBT,11801,Patrick R
 ABA League,aba_league,2026,16943165,10,2026-12-06,KK Bosna,L,UBT,12461,Luca Illés,88.0,False,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0
 ABA League,aba_league,2026,16943165,10,2026-12-06,KK Bosna,L,UBT,12801,Javonte Smart,1.0,False,1707,28.45,22,3,9,3,10,7,7,1,0,1,3,1,0,3,2,-3.0,9.0
 ABA League,aba_league,2026,16943165,10,2026-12-06,KK Bosna,L,UBT,13300,Javon Bess,20.0,True,631,10.52,2,1,1,0,4,0,0,2,1,1,1,0,0,0,0,3.0,1.0
+ABA League,aba_league,2026,16943165,10,2026-12-06,KK Bosna,L,UBT,14840,Dušan Beslać,3.0,False,747,12.45,6,0,0,1,2,3,5,1,0,1,0,0,0,0,4,12.0,0.0
 ABA League,aba_league,2026,16943165,10,2026-12-06,KK Bosna,L,UBT,14841,Jalyn McCreary,8.0,True,1670,27.83,18,6,9,2,2,0,0,6,3,3,0,1,1,1,3,-11.0,19.0
 ABA League,aba_league,2026,16943165,10,2026-12-06,KK Bosna,L,UBT,14843,Christian Bishop,13.0,True,1134,18.9,4,2,3,0,0,0,0,1,0,1,1,1,2,2,4,-13.0,2.0
 ABA League,aba_league,2026,16943165,10,2026-12-06,KK Bosna,L,UBT,14844,Malcolm Hill,21.0,False,1349,22.48,5,1,3,1,4,0,0,7,1,6,0,2,0,1,2,-2.0,6.0
 ABA League,aba_league,2026,16943165,10,2026-12-06,KK Bosna,L,UBT,14845,Bogdan Nicolescu,24.0,False,447,7.45,3,0,0,1,2,0,0,1,0,1,0,0,0,0,3,-1.0,0.0
 ABA League,aba_league,2026,16943165,10,2026-12-06,KK Bosna,L,UBT,15407,Leland Walker,5.0,True,1915,31.92,19,3,12,2,4,7,7,4,1,3,5,1,0,2,3,5.0,13.0
-ABA League,aba_league,2026,16943165,10,2026-12-06,KK Bosna,L,UBT,14840,Dušan Beslać,3.0,False,747,12.45,6,0,0,1,2,3,5,1,0,1,0,0,0,0,4,12.0,0.0
 ABA League,aba_league,2026,16943051,2,,BC Vienna,W,UBT,6240,Uroš Plavšić,22.0,False,1638,27.3,15,6,6,0,2,3,4,6,0,6,5,1,1,3,3,11.0,19.0
 ABA League,aba_league,2026,16943051,2,,BC Vienna,W,UBT,7729,Kristian Kullamäe,77.0,False,1438,23.97,14,3,4,2,6,2,2,4,2,2,2,0,0,0,2,17.0,13.0
 ABA League,aba_league,2026,16943051,2,,BC Vienna,W,UBT,11801,Patrick Richard,35.0,False,223,3.72,0,0,0,0,0,0,0,1,0,1,0,0,0,0,2,1.0,-1.0
@@ -913,6 +913,17 @@ EuroCup,eurocup,2026,118,8,2026-11-18,MAXIMA ROMA,W,UBT,14843,Christian Bishop,1
 EuroCup,eurocup,2026,118,8,2026-11-18,MAXIMA ROMA,W,UBT,14844,Malcolm Hill,21.0,False,1750,29.17,6,0,0,2,5,0,0,2,0,2,1,0,0,0,1,12.0,8.0
 EuroCup,eurocup,2026,118,8,2026-11-18,MAXIMA ROMA,W,UBT,14845,Bogdan Nicolescu,24.0,True,924,15.4,0,0,1,0,1,0,0,3,1,2,0,0,0,0,3,-5.0,-2.0
 EuroCup,eurocup,2026,118,8,2026-11-18,MAXIMA ROMA,W,UBT,15407,Leland Walker,5.0,True,1494,24.9,12,3,7,1,3,3,4,0,0,0,5,1,0,1,3,9.0,9.0
+EuroCup,eurocup,2026,135,9,2026-12-09,UMANA REYER VENICE,L,UBT,7729,Kristian Kullamäe,77,True,1347,22.45,13,3,6,2,5,1,2,2,0,2,2,0,0,4,2,-24.0,6.0
+EuroCup,eurocup,2026,135,9,2026-12-09,UMANA REYER VENICE,L,UBT,11801,Patrick Richard,35,False,872,14.53,8,2,2,1,3,1,2,5,2,3,0,2,0,1,1,0.0,11.0
+EuroCup,eurocup,2026,135,9,2026-12-09,UMANA REYER VENICE,L,UBT,12461,Luca Illés,88,False,756,12.6,0,0,0,0,1,0,0,3,1,2,3,0,0,0,2,2.0,3.0
+EuroCup,eurocup,2026,135,9,2026-12-09,UMANA REYER VENICE,L,UBT,12801,Javonte Smart,1,False,1397,23.28,10,2,5,1,6,3,3,2,0,2,2,1,0,3,0,-30.0,8.0
+EuroCup,eurocup,2026,135,9,2026-12-09,UMANA REYER VENICE,L,UBT,13300,Javon Bess,20,True,1289,21.48,2,1,2,0,1,0,0,3,1,2,2,0,1,1,0,3.0,6.0
+EuroCup,eurocup,2026,135,9,2026-12-09,UMANA REYER VENICE,L,UBT,14840,Dušan Beslać,3,False,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0
+EuroCup,eurocup,2026,135,9,2026-12-09,UMANA REYER VENICE,L,UBT,14841,Jalyn McCreary,8,True,1602,26.7,11,4,5,0,2,3,4,4,2,2,1,1,0,2,1,-32.0,11.0
+EuroCup,eurocup,2026,135,9,2026-12-09,UMANA REYER VENICE,L,UBT,14843,Christian Bishop,13,True,1668,27.8,15,6,9,0,1,3,3,4,0,4,0,1,0,2,4,-13.0,14.0
+EuroCup,eurocup,2026,135,9,2026-12-09,UMANA REYER VENICE,L,UBT,14844,Malcolm Hill,21,False,751,12.52,0,0,3,0,2,0,0,0,0,0,1,0,0,0,0,-18.0,-4.0
+EuroCup,eurocup,2026,135,9,2026-12-09,UMANA REYER VENICE,L,UBT,14845,Bogdan Nicolescu,24,False,1145,19.08,1,0,1,0,2,1,2,1,0,1,0,1,0,0,1,-17.0,0.0
+EuroCup,eurocup,2026,135,9,2026-12-09,UMANA REYER VENICE,L,UBT,15407,Leland Walker,5,True,1173,19.55,14,2,5,1,3,7,9,5,1,4,4,0,0,1,4,-1.0,17.0
 Liga Națională,liga_nationala,2024,12850814,2,2024-09-29,CSM Oradea,L,UBT,2820,Sasu Salin,,True,1420,23.67,1,0,1,0,4,1,2,5,3,2,4,1,0,0,2,2.0,3.0
 Liga Națională,liga_nationala,2024,12850814,2,2024-09-29,CSM Oradea,L,UBT,5714,Mareks Mejeris,,False,1327,22.12,4,2,2,0,0,0,0,1,1,0,0,2,0,0,2,-13.0,5.0
 Liga Națională,liga_nationala,2024,12850814,2,2024-09-29,CSM Oradea,L,UBT,10651,Kevin Hervey,,True,1678,27.97,13,4,6,0,5,5,6,8,1,7,2,2,2,5,2,-5.0,12.0
