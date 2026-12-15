@@ -1,13 +1,6 @@
 {
   "games": [
     {
-      "id": 16943165,
-      "competition_key": "aba_league",
-      "start_utc": "2026-12-06T19:00:00+00:00",
-      "home": "KK Bosna",
-      "away": "U-Banca Transilvania Cluj-Napoca"
-    },
-    {
       "id": 16561720,
       "competition_key": "eurocup",
       "start_utc": "2026-12-09T19:00:00+00:00",
