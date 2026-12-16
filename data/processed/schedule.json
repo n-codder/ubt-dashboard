@@ -1,13 +1,6 @@
 {
   "games": [
     {
-      "id": 16561720,
-      "competition_key": "eurocup",
-      "start_utc": "2026-12-09T19:00:00+00:00",
-      "home": "Umana Reyer Venezia",
-      "away": "U-Banca Transilvania Cluj-Napoca"
-    },
-    {
       "id": 16561736,
       "competition_key": "eurocup",
       "start_utc": "2026-12-16T17:00:00+00:00",
@@ -31,7 +24,7 @@
     {
       "id": 16943199,
       "competition_key": "aba_league",
-      "start_utc": "2026-12-26T17:00:00+00:00",
+      "start_utc": "2026-12-26T15:00:00+00:00",
       "home": "U-Banca Transilvania Cluj-Napoca",
       "away": "KK Partizan Mozzart Bet"
     },
