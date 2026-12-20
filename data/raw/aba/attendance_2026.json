@@ -52,5 +52,11 @@
     "aba_match": 99,
     "attendance": 1926,
     "venue": "Zetra Olympic Hall"
+  },
+  "16943194": {
+    "date": "2026-12-20",
+    "aba_match": 118,
+    "attendance": 1500,
+    "venue": "Dvorana Krešimir Ćosić"
   }
 }
