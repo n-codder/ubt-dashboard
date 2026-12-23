@@ -1,13 +1,6 @@
 {
   "games": [
     {
-      "id": 16561736,
-      "competition_key": "eurocup",
-      "start_utc": "2026-12-16T17:00:00+00:00",
-      "home": "U-Banca Transilvania Cluj-Napoca",
-      "away": "Šiauliai"
-    },
-    {
       "id": 16943194,
       "competition_key": "aba_league",
       "start_utc": "2026-12-20T16:00:00+00:00",
