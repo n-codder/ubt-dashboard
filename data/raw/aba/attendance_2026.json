@@ -58,5 +58,11 @@
     "aba_match": 118,
     "attendance": 1500,
     "venue": "Dvorana Krešimir Ćosić"
+  },
+  "16943199": {
+    "date": "2026-12-26",
+    "aba_match": 126,
+    "attendance": 7668,
+    "venue": "BT Arena"
   }
 }
