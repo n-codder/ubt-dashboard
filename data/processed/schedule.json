@@ -1,13 +1,6 @@
 {
   "games": [
     {
-      "id": 16943194,
-      "competition_key": "aba_league",
-      "start_utc": "2026-12-20T16:00:00+00:00",
-      "home": "KK Zadar",
-      "away": "U-Banca Transilvania Cluj-Napoca"
-    },
-    {
       "id": 16561752,
       "competition_key": "eurocup",
       "start_utc": "2026-12-23T19:30:00+00:00",
@@ -45,7 +38,7 @@
     {
       "id": 16943229,
       "competition_key": "aba_league",
-      "start_utc": "2027-01-09T17:00:00+00:00",
+      "start_utc": "2027-01-09T11:00:00+00:00",
       "home": "U-Banca Transilvania Cluj-Napoca",
       "away": "KK Spartak Office Shoes"
     },
