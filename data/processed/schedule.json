@@ -1,13 +1,6 @@
 {
   "games": [
     {
-      "id": 16561752,
-      "competition_key": "eurocup",
-      "start_utc": "2026-12-23T19:30:00+00:00",
-      "home": "London Lions",
-      "away": "U-Banca Transilvania Cluj-Napoca"
-    },
-    {
       "id": 16943199,
       "competition_key": "aba_league",
       "start_utc": "2026-12-26T15:00:00+00:00",
